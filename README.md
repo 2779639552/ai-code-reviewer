@@ -2,6 +2,8 @@
 
 AI-powered GitHub Pull Request code review tool that helps developers improve review efficiency and quality through intelligent analysis.
 
+> 🎓 **学习项目（portfolio / learning project）** —— CLI 工具链核心已完成（PR 拉取 → 分块 → LLM 审查 → 三格式报告）；Roadmap 中的「内联 PR 评论」「GitHub Actions 集成」为规划项，尚未实现。
+
 ## Features
 
 - **📋 PR Change Summary** — Understand what a PR does at a glance
@@ -112,7 +114,7 @@ This PR introduces JWT-based authentication middleware...
 
 ## 1. Model Selection Strategy
 
-### Default: Claude Sonnet 4.6 (`claude-sonnet-4-6`)
+### Default: Claude Sonnet 5 (`claude-sonnet-5`)
 
 Sonnet is the default choice because it offers the **best quality/speed/cost balance** for code review:
 
@@ -121,7 +123,7 @@ Sonnet is the default choice because it offers the **best quality/speed/cost bal
 - **Context Window**: 200K tokens — sufficient for processing multiple files with full diff context
 - **Cost Efficiency**: ~3x cheaper than Opus while maintaining high accuracy for the majority of review tasks
 
-### Optional: Claude Opus 4.8 (`claude-opus-4-8`)
+### Optional: Claude Opus 5 (`claude-opus-5`)
 
 Available via `--model opus` for **critical review scenarios**:
 

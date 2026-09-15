@@ -15,8 +15,8 @@ class ModelTier(Enum):
     """Available model tiers for different analysis needs."""
 
     FAST = "claude-haiku-4-5-20251001"  # Quick first-pass, low-cost
-    BALANCED = "claude-sonnet-4-6"  # Best quality/speed/cost balance (default)
-    THOROUGH = "claude-opus-4-8"  # Deep analysis for critical reviews
+    BALANCED = "claude-sonnet-5"  # Best quality/speed/cost balance (default)
+    THOROUGH = "claude-opus-5"  # Deep analysis for critical reviews
 
 
 class ReviewDepth(Enum):

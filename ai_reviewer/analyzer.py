@@ -137,9 +137,9 @@ class AIAnalyzer:
     """AI-powered code analysis using Claude API.
 
     Design decisions:
-    - Model Selection: Sonnet 4.6 is the default — it offers the best
+    - Model Selection: Sonnet 5 is the default — it offers the best
       balance of code understanding quality, speed, and cost for the
-      code review use case. Opus 4.8 is available for critical/security
+      code review use case. Opus 5 is available for critical/security
       reviews. Haiku 4.5 serves as a fast pre-filter.
     - Context Strategy: Multi-layered — PR metadata always included,
       files grouped by related changes, with configurable context window.
